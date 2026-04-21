@@ -1,0 +1,139 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+.container-navbar {
+    background-color: #333;
+    width: 100%;
+    height: 10vh;
+}
+
+.ul-navbar {
+    display: flex;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+}
+
+.li-navbar {
+    list-style-type: none;
+    padding: 10px;
+    margin: 5px;
+    color: white;
+    font-size: 30px;
+}
+
+.li-navbar:hover {
+    background-color: tomato;
+    transition: .5s ease-in-out;
+    transition-delay: .2s;
+    border-radius: 8px;
+}
+
+.a-navbar {
+    color: white;
+    text-decoration: none;
+}
+
+.container-content {
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.a-content {
+    background-color: white;
+    width: 400px;
+    height: 280px;
+    text-decoration: none;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 50px;
+    box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+/* CSS halaman portofolio */
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* jarak antar kotak */
+    margin-top: 50px;
+}
+
+.container-content-porto {
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+
+/* card */
+.a-content-porto {
+    background-color: white;
+    width: 300px;
+    height: 170px;
+    text-decoration: none;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* judul */
+.a-content-porto h3 {
+    margin-bottom: 15px;
+}
+
+/* list */
+.a-content-porto ul {
+    padding: 0;
+}
+
+.a-content-porto ul li {
+    margin: 10px 0;
+}
+
+/* link praktikum */
+.a-content-porto ul li a {
+    text-decoration: none;
+    color: blue;
+}
+
+.a-content-porto ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Akhir CSS halaman portofolio */
+
+.img-content {
+    width: 50%;
+    height: 50%;
+}
+
+.container-footer {
+    background-color: rgb(138, 127, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 6vh;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.h1-footer {
+    font-size: 18px;
+    color: white;
+}
